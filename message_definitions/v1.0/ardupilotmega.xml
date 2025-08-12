@@ -1327,7 +1327,7 @@
       <field type="float" name="p4">Parameter 4 (meaning depends on event_id, see CAMERA_STATUS_TYPES enum).</field>
     </message>
     <!-- camera feedback message - can be originated from CCB (in response to a CAMERA_STATUS), or directly from the autopilot as part of a DO_DIGICAM_CONTROL-->
-    <message id="180" name="CAMERA_FEEDBACK">
+    <message id="30001" name="CAMERA_FEEDBACK">
       <description>Camera Capture Feedback.</description>
       <field type="uint64_t" name="time_usec" units="us">Image timestamp (since UNIX epoch), as passed in by CAMERA_STATUS message (or autopilot if no CCB).</field>
       <field type="uint8_t" name="target_system">System ID.</field>
@@ -1353,13 +1353,13 @@
       <extensions/>
       <field type="uint16_t" name="completed_captures">Completed image captures.</field>
     </message>
-    <message id="181" name="BATTERY2">
+    <message id="30002" name="BATTERY2">
       <deprecated since="2017-04" replaced_by="BATTERY_STATUS"/>
       <description>2nd Battery status</description>
       <field type="uint16_t" name="voltage" units="mV">Voltage.</field>
       <field type="int16_t" name="current_battery" units="cA">Battery current, -1: autopilot does not measure the current.</field>
     </message>
-    <message id="182" name="AHRS3">
+    <message id="30003" name="AHRS3">
       <description>Status of third AHRS filter if available. This is for ANU research group (Ali and Sean).</description>
       <field type="float" name="roll" units="rad">Roll angle.</field>
       <field type="float" name="pitch" units="rad">Pitch angle.</field>
@@ -1372,20 +1372,20 @@
       <field type="float" name="v3">Test variable3.</field>
       <field type="float" name="v4">Test variable4.</field>
     </message>
-    <message id="183" name="AUTOPILOT_VERSION_REQUEST">
+    <message id="30004" name="AUTOPILOT_VERSION_REQUEST">
       <description>Request the autopilot version from the system/component.</description>
       <field type="uint8_t" name="target_system">System ID.</field>
       <field type="uint8_t" name="target_component">Component ID.</field>
     </message>
     <!-- remote log messages -->
-    <message id="184" name="REMOTE_LOG_DATA_BLOCK">
+    <message id="30005" name="REMOTE_LOG_DATA_BLOCK">
       <description>Send a block of log data to remote location.</description>
       <field type="uint8_t" name="target_system">System ID.</field>
       <field type="uint8_t" name="target_component">Component ID.</field>
       <field type="uint32_t" name="seqno" enum="MAV_REMOTE_LOG_DATA_BLOCK_COMMANDS">Log data block sequence number.</field>
       <field type="uint8_t[200]" name="data">Log data block.</field>
     </message>
-    <message id="185" name="REMOTE_LOG_BLOCK_STATUS">
+    <message id="30006" name="REMOTE_LOG_BLOCK_STATUS">
       <description>Send Status of each log block that autopilot board might have sent.</description>
       <field type="uint8_t" name="target_system">System ID.</field>
       <field type="uint8_t" name="target_component">Component ID.</field>

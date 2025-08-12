@@ -261,12 +261,12 @@
       <field type="uint8_t[40]" name="sue_ID_VEHICLE_MODEL_NAME">Serial UDB Extra Model Name Of Vehicle</field>
       <field type="uint8_t[20]" name="sue_ID_VEHICLE_REGISTRATION">Serial UDB Extra Registraton Number of Vehicle</field>
     </message>
-    <message id="180" name="SERIAL_UDB_EXTRA_F16">
+    <message id="30007" name="SERIAL_UDB_EXTRA_F16">
       <description>Backwards compatible version of SERIAL_UDB_EXTRA F16 format</description>
       <field type="uint8_t[40]" name="sue_ID_LEAD_PILOT">Serial UDB Extra Name of Expected Lead Pilot</field>
       <field type="uint8_t[70]" name="sue_ID_DIY_DRONES_URL">Serial UDB Extra URL of Lead Pilot or Team</field>
     </message>
-    <message id="181" name="ALTITUDES">
+    <message id="30008" name="ALTITUDES">
       <description>The altitude measured by sensors and IMU</description>
       <field type="uint32_t" name="time_boot_ms">Timestamp (milliseconds since system boot)</field>
       <field type="int32_t" name="alt_gps">GPS altitude (MSL) in meters, expressed as * 1000 (millimeters)</field>
@@ -276,7 +276,7 @@
       <field type="int32_t" name="alt_range_finder">Rangefinder Altitude above ground in meters, expressed as * 1000 (millimeters)</field>
       <field type="int32_t" name="alt_extra">Extra altitude above ground in meters, expressed as * 1000 (millimeters)</field>
     </message>
-    <message id="182" name="AIRSPEEDS">
+    <message id="30009" name="AIRSPEEDS">
       <description>The airspeed measured by sensors and IMU</description>
       <field type="uint32_t" name="time_boot_ms">Timestamp (milliseconds since system boot)</field>
       <field type="int16_t" name="airspeed_imu">Airspeed estimate from IMU, cm/s</field>
@@ -286,13 +286,13 @@
       <field type="int16_t" name="aoa">Angle of attack sensor, degrees * 10</field>
       <field type="int16_t" name="aoy">Yaw angle sensor, degrees * 10</field>
     </message>
-    <message id="183" name="SERIAL_UDB_EXTRA_F17">
+    <message id="30010" name="SERIAL_UDB_EXTRA_F17">
       <description>Backwards compatible version of SERIAL_UDB_EXTRA F17 format</description>
       <field type="float" name="sue_feed_forward">SUE Feed Forward Gain</field>
       <field type="float" name="sue_turn_rate_nav">SUE Max Turn Rate when Navigating</field>
       <field type="float" name="sue_turn_rate_fbw">SUE Max Turn Rate in Fly By Wire Mode</field>
     </message>
-    <message id="184" name="SERIAL_UDB_EXTRA_F18">
+    <message id="30011" name="SERIAL_UDB_EXTRA_F18">
       <description>Backwards compatible version of SERIAL_UDB_EXTRA F18 format</description>
       <field type="float" name="angle_of_attack_normal">SUE Angle of Attack Normal</field>
       <field type="float" name="angle_of_attack_inverted">SUE Angle of Attack Inverted</field>
@@ -300,7 +300,7 @@
       <field type="float" name="elevator_trim_inverted">SUE Elevator Trim Inverted</field>
       <field type="float" name="reference_speed">SUE reference_speed</field>
     </message>
-    <message id="185" name="SERIAL_UDB_EXTRA_F19">
+    <message id="30012" name="SERIAL_UDB_EXTRA_F19">
       <description>Backwards compatible version of SERIAL_UDB_EXTRA F19 format</description>
       <field type="uint8_t" name="sue_aileron_output_channel">SUE aileron output channel</field>
       <field type="uint8_t" name="sue_aileron_reversed">SUE aileron reversed</field>
